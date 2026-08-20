@@ -1,0 +1,18 @@
+{
+  "name": "noise-lab-report-agent",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('.next', { recursive: true, force: true })\"",
+    "dev": "next dev",
+    "predev": "npm run clean",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "15.3.2",
+    "pdf2json": "^3.2.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  }
+}
